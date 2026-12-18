@@ -3,7 +3,7 @@ title: "Work to date"
 ---
 
 ::: justify-text
-PHES-EF is in its second step: generating the candidate evaluation items that panellists will rate in the e-Delphi survey. Two scoping reviews have mapped how surveillance systems are evaluated across public health, animal health, One Health and wastewater-based surveillance. The identified terms have been reconciled into a draft framework, which the executive group will review before the survey opens in 2027. This page summarizes that work and gives a glimpse into what panellists will see when completing the survey.
+PHES-EF is in its second step: generating the candidate evaluation items that panellists will rate in the e-Delphi survey. Two scoping reviews have mapped how surveillance systems are evaluated across public health, animal health, One Health and wastewater and environmental surveillance (WES). The identified terms have been reconciled into a draft framework, which the executive group will review before the survey opens in 2027. This page summarizes that work and gives a glimpse into what panellists will see when completing the survey.
 
 <!-- Sources reviewed: scoping reviews 1 and 2. Reported concepts: unique reported_concept entries in all_concepts_long of 2026-02_17_ScopingReview_ReportedConcepts.xlsx (422 ignoring capitalization; 427 as written). Candidate items: distinct Round 1 items in the e-Delphi pathway walkthrough (58, including the unrated system description; Acceptability and engagement is listed under two domains but counted once). Update as the framework changes. -->
 
@@ -37,7 +37,7 @@ PHES-EF is in its second step: generating the candidate evaluation items that pa
 
 ```{=html}
 <ol class="build-steps">
-  <li><span class="build-num">1</span><span class="build-title">Review</span><span class="build-text">Two scoping reviews: existing evaluation frameworks, and lessons learned from wastewater-based surveillance during COVID-19.</span></li>
+  <li><span class="build-num">1</span><span class="build-title">Review</span><span class="build-text">Two scoping reviews: existing evaluation frameworks, and lessons learned from WES during COVID-19.</span></li>
   <li><span class="build-num">2</span><span class="build-title">Extract</span><span class="build-text">Evaluation terms, definitions and measurement approaches coded from each source.</span></li>
   <li><span class="build-num">3</span><span class="build-title">Reconcile</span><span class="build-text">Terms matched across disciplines, recording synonyms and related terms.</span></li>
   <li><span class="build-num">4</span><span class="build-title">Organize</span><span class="build-text">Terms arranged into themes, domains and attributes, then reviewed by the executive group.</span></li>
@@ -78,7 +78,7 @@ Evaluation terms are not used the same way in every field. The same word can mea
 
 ### Bringing disciplines together
 
-Each surveillance tradition has its own evaluation focus. Public health frameworks emphasize how quickly and accurately a system detects cases; animal health frameworks add costs and laboratory performance; One Health frameworks emphasize governance and collaboration across sectors; and wastewater-based surveillance adds early warning, coverage and ethics. PHES-EF brings these together into one comprehensive view of public health environmental surveillance.
+Each surveillance tradition has its own evaluation focus. Public health frameworks emphasize how quickly and accurately a system detects cases; animal health frameworks add costs and laboratory performance; One Health frameworks emphasize governance and collaboration across sectors; and WES adds early warning, coverage and ethics. PHES-EF brings these together into one comprehensive view of public health environmental surveillance.
 
 ```{=html}
 <div class="disc-graphic" role="img" aria-label="Four surveillance disciplines, each with its own evaluation focus, combine into the PHES-EF framework">
@@ -96,7 +96,7 @@ Each surveillance tradition has its own evaluation focus. Public health framewor
     <ul class="disc-focus"><li>Governance</li><li>Professional partnerships</li><li>System integration</li><li>Data sharing</li></ul>
   </div>
   <div class="disc-card disc-ww">
-    <p class="disc-name">Wastewater-based surveillance</p>
+    <p class="disc-name">Wastewater and environmental surveillance</p>
     <ul class="disc-focus"><li>Early-warning lead time</li><li>Coverage</li><li>Consent and public authorization</li><li>Community engagement</li></ul>
   </div>
 </div>
@@ -198,7 +198,7 @@ Acceptability and engagement capture the willingness of actors and end-users to 
 
 Acceptability was formally defined in the surveillance evaluation literature in 1988 as “the willingness of individuals and organizations to participate in the surveillance system”. (CDC 1988) The updated guidelines kept this definition while expanding the influencing factors to include community participation, data feedback to reporting sources, and confidentiality protections. (CDC 2001) The combined construct of acceptability and engagement first appeared in standardized terminology for animal health surveillance, defined as “the willingness of persons and organisations to participate in the surveillance system, and the degree to which each of these users is involved in the surveillance process”. (Hoinville 2013) This expanded definition was then put into practice through participatory diagramming methods (relational, flow and impact diagrams) to assess actor roles, information flows and trust within surveillance systems (Calba 2015), and later formalized in the AccePT toolkit, which assesses objective adequacy, operational satisfaction, role recognition and trust among actors. (Goutard 2022)
 
-Public health frameworks have treated acceptability primarily as a willingness construct. (CDC 1988; CDC 2001; Groseclose 2010; Azofeifa 2018) In animal health, the SERVAL framework relabelled the concept “participation”, the extent to which user groups “get involved in the surveillance process”, explicitly incorporating the engagement dimension. (Drewe 2015) One Health and multi-sectoral evaluations expanded it to include institutional trust and political will across contributing sectors, highlighting mutual understanding and willingness to collaborate. (Bordier 2020; Innes 2022) In wastewater-based surveillance, evaluators assessed “the extent to which end-users and stakeholders were willing to participate in the pilot WS and in the future”. (Amato 2023) In Indigenous community surveillance, acceptability was linked to cultural appropriateness and to community ownership and control of data. (Auer 2011) Acceptability and engagement is now widely recognized as a combined, multi-dimensional attribute that encompasses willingness, active involvement and trust.
+Public health frameworks have treated acceptability primarily as a willingness construct. (CDC 1988; CDC 2001; Groseclose 2010; Azofeifa 2018) In animal health, the SERVAL framework relabelled the concept “participation”, the extent to which user groups “get involved in the surveillance process”, explicitly incorporating the engagement dimension. (Drewe 2015) One Health and multi-sectoral evaluations expanded it to include institutional trust and political will across contributing sectors, highlighting mutual understanding and willingness to collaborate. (Bordier 2020; Innes 2022) In WES, evaluators assessed “the extent to which end-users and stakeholders were willing to participate in the pilot WS and in the future”. (Amato 2023) In Indigenous community surveillance, acceptability was linked to cultural appropriateness and to community ownership and control of data. (Auer 2011) Acceptability and engagement is now widely recognized as a combined, multi-dimensional attribute that encompasses willingness, active involvement and trust.
 
 ```{=html}
 </div>
@@ -231,7 +231,7 @@ Public health frameworks have treated acceptability primarily as a willingness c
 
 ## What the survey will look like
 
-In Round 1, panellists will see the items in their expertise pathway, grouped by domain, and rate whether each one should be included in the framework. Try the example below.
+In Round 1, panellists will see the items in their expertise pathway, grouped by domain, and rate how important each one is for inclusion in the framework. Try the example below.
 
 ```{=html}
 <div class="survey-preview">
@@ -240,15 +240,15 @@ In Round 1, panellists will see the items in their expertise pathway, grouped by
   <p class="sv-name">Acceptability and engagement</p>
   <p class="sv-def">The willingness of individuals and organizations to participate in the surveillance system and the depth of their active involvement.</p>
   <fieldset class="sv-scale" id="sv-scale">
-    <legend>How relevant is this attribute for inclusion in the evaluation framework?</legend>
+    <legend>How important is this attribute for inclusion in the evaluation framework?</legend>
     <div class="sv-options">
-<label class="sv-opt"><input type="radio" name="sv-rating" value="1"><span><b>1</b>Highly irrelevant</span></label>
-<label class="sv-opt"><input type="radio" name="sv-rating" value="2"><span><b>2</b>Moderately irrelevant</span></label>
-<label class="sv-opt"><input type="radio" name="sv-rating" value="3"><span><b>3</b>Slightly irrelevant</span></label>
+<label class="sv-opt"><input type="radio" name="sv-rating" value="1"><span><b>1</b>Highly unimportant</span></label>
+<label class="sv-opt"><input type="radio" name="sv-rating" value="2"><span><b>2</b>Moderately unimportant</span></label>
+<label class="sv-opt"><input type="radio" name="sv-rating" value="3"><span><b>3</b>Slightly unimportant</span></label>
 <label class="sv-opt"><input type="radio" name="sv-rating" value="4"><span><b>4</b>Neutral</span></label>
-<label class="sv-opt"><input type="radio" name="sv-rating" value="5"><span><b>5</b>Slightly relevant</span></label>
-<label class="sv-opt"><input type="radio" name="sv-rating" value="6"><span><b>6</b>Moderately relevant</span></label>
-<label class="sv-opt"><input type="radio" name="sv-rating" value="7"><span><b>7</b>Highly relevant</span></label>
+<label class="sv-opt"><input type="radio" name="sv-rating" value="5"><span><b>5</b>Slightly important</span></label>
+<label class="sv-opt"><input type="radio" name="sv-rating" value="6"><span><b>6</b>Moderately important</span></label>
+<label class="sv-opt"><input type="radio" name="sv-rating" value="7"><span><b>7</b>Highly important</span></label>
     </div>
   </fieldset>
   <label class="sv-optout"><input type="checkbox" id="sv-optout"> Skip, I do not feel comfortable rating this attribute</label>
@@ -259,7 +259,7 @@ In Round 1, panellists will see the items in their expertise pathway, grouped by
     var scale = document.getElementById("sv-scale");
     var optout = document.getElementById("sv-optout");
     var feedback = document.getElementById("sv-feedback");
-    var labels = ["Highly irrelevant", "Moderately irrelevant", "Slightly irrelevant", "Neutral", "Slightly relevant", "Moderately relevant", "Highly relevant"];
+    var labels = ["Highly unimportant", "Moderately unimportant", "Slightly unimportant", "Neutral", "Slightly important", "Moderately important", "Highly important"];
     scale.addEventListener("change", function (e) {
       var v = Number(e.target.value);
       feedback.textContent = "Recorded (example only): " + v + " of 7, " + labels[v - 1].toLowerCase() + ".";
@@ -275,7 +275,7 @@ In Round 1, panellists will see the items in their expertise pathway, grouped by
 </script>
 ```
 
-In Round 2, items without consensus will be rated again on four properties: relevance and practical utility; scientific rigour; feasibility; and equity. See [how consensus is defined](delphi.qmd#defining-consensus) on the Delphi study page.
+In Round 2, all items except those with consensus that they are unimportant will be rated on four properties: impact and practical utility; scientific rigour and validity; feasibility, adaptability and resource implications; and equity, mitigation of bias and inclusiveness. See [how consensus is defined](delphi.qmd#defining-consensus) on the Delphi study page.
 
 ## Draft framework structure
 

@@ -13,7 +13,7 @@ bibliography: references.bib
 <div class="declaration-body">
 ```
 
-Public health environmental surveillance, such as wastewater-based surveillance, expanded rapidly during the COVID-19 pandemic, but there is still no agreed way to evaluate how well these systems work. PHES-EF will provide a shared framework for doing so. [Read more on the About page.](about.qmd#why-phes-ef-is-needed)
+Public health environmental surveillance, such as wastewater and environmental surveillance (WES), expanded rapidly during the COVID-19 pandemic, but there is still no agreed way to evaluate how well these systems work. PHES-EF will provide a shared framework for doing so. [Read more on the About page.](about.qmd#why-phes-ef-is-needed)
 
 ```{=html}
 </div>
@@ -39,7 +39,7 @@ The Delphi method is an iterative, multi-round survey approach that uses control
 <div class="declaration-body">
 ```
 
-Registration for e-Delphi panellists will open in January 2027. Round 1 will run in March 2027, Round 2 will run from April to May 2027, and the consensus meeting will be held in September or October 2027. See the [study timeline](methods.qmd#timeline) for details.
+Registration for e-Delphi panellists will open in February 2027. Round 1 will run from March to April 2027, Round 2 will run from May to June 2027, and the consensus meeting will be held in September 2027. See the [study timeline](methods.qmd#timeline) for details.
 
 ```{=html}
 </div>
@@ -65,7 +65,7 @@ The eligibility criteria for e-Delphi survey panellists can be found on the [Del
 <div class="declaration-body">
 ```
 
-In Round 1, you will rate whether each candidate item in your expertise pathway should be included in the framework, using a 7-point scale, and you can suggest new items. In Round 2, you will rate new items and re-rate items that did not reach consensus on four properties. You can try an [example question](work-to-date.qmd#what-the-survey-will-look-like) on the Work to date page.
+In Round 1, you will rate how important each candidate item in your expertise pathway is for inclusion in the framework, using a 7-point scale, and you can suggest new items. In Round 2, you will rate every item that was not excluded in Round 1, plus any new items, on four properties: impact and practical utility; scientific rigour and validity; feasibility, adaptability and resource implications; and equity, mitigation of bias and inclusiveness. You can try an [example question](work-to-date.qmd#what-the-survey-will-look-like) on the Work to date page.
 
 ```{=html}
 </div>

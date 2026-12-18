@@ -5,11 +5,11 @@ bibliography: references.bib
 ---
 
 ::: justify-text
-PHES-EF (Public Health Environmental Surveillance Evaluation Framework) is an international consensus study to develop a framework for evaluating public health environmental surveillance systems, using wastewater-based surveillance as an example.
+PHES-EF (Public Health Environmental Surveillance Evaluation Framework) is an international consensus study to develop a framework for evaluating public health environmental surveillance systems, using wastewater and environmental surveillance (WES) as an example.
 
 ## Why PHES-EF is needed
 
-Public health environmental surveillance, which monitors health threats using samples from the environment, expanded rapidly during the coronavirus disease (COVID-19) pandemic. Wastewater-based surveillance is the most prominent example. As these systems diversify and become part of routine public health practice, there is still no agreed way to evaluate them, and standard methods for analysing and reporting their data remain unclear [@manuel2021].
+Public health environmental surveillance, which monitors health threats using samples from the environment, expanded rapidly during the coronavirus disease (COVID-19) pandemic. WES is the most prominent example. As these systems diversify and become part of routine public health practice, there is still no agreed way to evaluate them, and standard methods for analysing and reporting their data remain unclear [@manuel2021].
 
 A shared evaluation framework will help public health agencies, decision-makers and researchers to:
 

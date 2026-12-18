@@ -13,11 +13,11 @@
 <!-- HOME PAGE TEXT -->
 
 ::: justify-text
-PHES-EF is an international consensus study that will develop a comprehensive framework to evaluate public health environmental surveillance systems. We will use wastewater-based surveillance as our primary example.
+PHES-EF is an international consensus study that will develop a comprehensive framework to evaluate public health environmental surveillance systems. We will use wastewater and environmental surveillance (WES) as our primary example.
 
 <b>Our approach:</b> We will use the Delphi method—an iterative survey process using structured feedback and expert anonymity to build consensus. A diverse panel of global experts will help us create an evidence-informed framework for assessing surveillance system performance. [Learn more about the e-Delphi study.](delphi.qmd)
 
-<b>Next steps:</b> We will finalize the list of candidate items this fall. Registration for e-Delphi panellists will open in January 2027, Round 1 of the survey will run in March 2027 and Round 2 will run from April to May 2027.
+<b>Next steps:</b> We will finalize the list of candidate items this winter. Registration for e-Delphi panellists will open in February 2027, Round 1 of the survey will run from March to April 2027 and Round 2 will run from May to June 2027.
 
 ::: cta-box
 <b>Want to participate?</b> [Contact us](contact.qmd)
@@ -78,7 +78,7 @@ PHES-EF is an international consensus study that will develop a comprehensive fr
 ::: status-footer
 [See the study design](methods.qmd)
 
-[Last updated October 2026]{.last-updated}
+[Last updated December 2026]{.last-updated}
 :::
 
 ## Latest news
@@ -87,11 +87,11 @@ PHES-EF is an international consensus study that will develop a comprehensive fr
 
 ::::: news-grid
 :::: {.news-card .featured}
-[Study update]{.news-tag .tag-update} [October 2026]{.news-date}
+[Study update]{.news-tag .tag-update} [December 2026]{.news-date}
 
 ### Updated study timeline {.unnumbered .unlisted}
 
-Registration for e-Delphi panellists will open in January 2027. Round 1 will run in March 2027, Round 2 from April to May 2027, and the consensus meeting will be held in September or October 2027.
+Registration for e-Delphi panellists will open in February 2027. Round 1 will run from March to April 2027, Round 2 from May to June 2027, and the consensus meeting will be held in September 2027.
 
 [See the timeline →](methods.qmd#timeline){.news-link}
 ::::

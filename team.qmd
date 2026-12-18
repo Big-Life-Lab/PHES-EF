@@ -152,7 +152,7 @@ Our work on PHES-EF is led by an international collaborative group committed to 
 
 ## Executive group
 
-The executive group oversees and supports the development of PHES-EF. Co-chaired by Doug Manuel and David Buckeridge, it brings together members from five World Bank regions and all five of the study's discipline subgroups: public health, infectious disease and epidemiology; environmental and physical sciences; mathematical sciences; social sciences; and communication, knowledge translation and exchange.
+The executive group oversees and supports the development of PHES-EF. Co-chaired by Doug Manuel and David Buckeridge, it brings together members from `r c("one", "two", "three", "four", "five", "six", "seven")[n_regions]` World Bank regions and all five of the study's discipline subgroups: public health, infectious disease and epidemiology; environmental and physical sciences; mathematical sciences; social sciences; and communication, knowledge translation and exchange.
 
 Members contribute by:
 

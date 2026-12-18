@@ -19,7 +19,7 @@ embed-resources: true
 
 website:
   title: "PHES-EF"
-  description: "PHES-EF (Public Health Environmental Surveillance Evaluation Framework) is an international e-Delphi consensus study developing a framework to evaluate public health environmental surveillance systems, using wastewater-based surveillance as an example."
+  description: "PHES-EF (Public Health Environmental Surveillance Evaluation Framework) is an international e-Delphi consensus study developing a framework to evaluate public health environmental surveillance systems, using wastewater and environmental surveillance (WES) as an example."
   site-url: "https://phes-ef.org"
   repo-url: "https://github.com/big-life-lab/PHES-EF"
   favicon: assets/phes-ef-logo_colour.png
