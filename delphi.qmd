@@ -41,7 +41,7 @@ Key dates for the survey and the rest of the study are in the [timeline on the S
 
 ## Recruitment of panellists
 
-We will recruit a multinational, multidisciplinary panel of wastewater-based surveillance experts, knowledge users, and engaged members of the public to complete the e-Delphi survey. Panellists will be selected to capture the multiple perspectives of those that influence the design, implementation, evaluation, use, and reporting of wastewater-based surveillance activities, including the following discipline subgroups: public health, infectious disease and epidemiology; environmental and physical sciences; mathematical sciences; social sciences; and communication, knowledge translation and exchange.
+We will recruit a multinational, multidisciplinary panel of wastewater and environmental surveillance (WES) experts, knowledge users, and engaged members of the public to complete the e-Delphi survey. Panellists will be selected to capture the multiple perspectives of those that influence the design, implementation, evaluation, use, and reporting of WES activities, including the following discipline subgroups: public health, infectious disease and epidemiology; environmental and physical sciences; mathematical sciences; social sciences; and communication, knowledge translation and exchange.
 
 We will aim to recruit at least 50 panellists, preferably with at least 8 to 10 people per discipline subgroup. Registration will open about four weeks before Round 1, and recruitment will continue during both rounds. Panellists will complete a short screening questionnaire and then receive an anonymous link to the survey. The study working group will monitor the distribution of registered panellists based on their demographic information and will try to distribute appropriately across discipline subgroups and other demographic markers.
 
@@ -67,7 +67,7 @@ Expertise subgroups:
 
 - An adult^1^
 - Proficient in English
-- Has a graduate degree in one of the listed specializations^2^, **or** ≥ 3 years of professional experience, **or** ≥ 2 peer-reviewed publications relating to wastewater-based surveillance
+- Has a graduate degree in one of the listed specializations^2^, **or** ≥ 3 years of professional experience, **or** ≥ 2 peer-reviewed publications relating to WES
 ::::
 
 :::: eligibility-card
@@ -77,7 +77,7 @@ Expertise subgroups:
 
 - An adult^1^
 - Proficient in English
-- A professional who does not have specialized training or qualifications in wastewater-based surveillance, but who uses surveillance to inform policy and action in their workplace
+- A professional who does not have specialized training or qualifications in WES, but who uses surveillance to inform policy and action in their workplace
 ::::
 
 :::: eligibility-card
@@ -104,19 +104,21 @@ We will conduct a two-round e-Delphi survey to generate consensus on evaluation 
 
 ### Round 1
 
-Panellists will rate each candidate item shown to them in their expertise pathway on whether it should be included in an evaluation framework, using a 7-point Likert scale. Candidate items will be generated from scoping review results and consultation with the study executive group. Free-text boxes will be included for panellists to provide feedback or suggest new candidate items for the next round. Items that reach consensus in Round 1 will not be re-rated in Round 2.
+Panellists will rate how important each candidate item shown to them in their expertise pathway is for inclusion in the evaluation framework, using a 7-point Likert scale. Candidate items will be generated from scoping review results and consultation with the study executive group. Free-text boxes will be included for panellists to provide feedback or suggest new candidate items for the next round. Round 1 will be used to settle exclusions only: items with consensus that they are unimportant will be excluded. All other items, along with new items suggested by panellists, will move to Round 2.
 
 Round 1 will be open for about five weeks, take about an hour to complete, and include two email reminders.
 
 ### Round 2
 
-Regardless of whether they participated in the previous round, panellists will be invited to participate in Round 2 of the e-Delphi survey. All panellists will be invited to rate new items and re-rate previous items that did not reach consensus. Items in Round 2 will be rated across four rating properties (see below). When re-rating their level of agreement, panellists will be presented with their previous round scores alongside the aggregate group results. Anonymous feedback from Round 1 will also be compiled and presented during Round 2.  Any newly suggested items during Round 2 will be deliberated on during the consensus meeting.
+Regardless of whether they participated in the previous round, panellists will be invited to participate in Round 2 of the e-Delphi survey. All panellists will be invited to rate every remaining item from Round 1, and any new items, on four rating properties (see below). When rating items carried over from Round 1, panellists will be presented with their previous Round 1 rating alongside the aggregate group results. Anonymous feedback from Round 1 will also be compiled and presented during Round 2. Round 2 will not determine consensus: it will characterize each item across the four rating properties, and all Round 2 items, with their ratings, will go to the consensus meeting. Any newly suggested items during Round 2 will also be deliberated on during the consensus meeting.
 
 ### Defining consensus
 
-In Round 2, candidate items will be assessed on the following four rating properties: (1) relevance and practical utility; (2) scientific rigour, validity and reliability; (3) feasibility, adaptability and resource implications; and (4) equity, inclusiveness, and mitigation of bias. 
+In Round 1, panellists will rate how important each candidate item is for inclusion in the framework. In Round 2, candidate items will be rated on the following four rating properties: (1) impact and practical utility; (2) scientific rigour and validity; (3) feasibility, adaptability and resource implications; and (4) equity, mitigation of bias and inclusiveness.
 
-A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be used to rate each property. A summary score for each candidate item will be created by calculating the median of the four property ratings. In Round 1, the single inclusion rating is used directly. Panellist ratings will then be categorised as excluded item (irrelevant: 1–2), further discussion (equivocal: 3–5), or core item (relevant: 6–7). Consensus for each item is defined as ≥ 70% of the panellist votes falling within the same category (1–2, 3–5, or 6–7). 
+A 7-point Likert scale (1 = highly unimportant to 7 = highly important) will be used for each rating. Ratings will be categorized as unimportant (1–2), equivocal (3–5) or important (6–7). Consensus for each item is defined as ≥ 70% of the panellist votes falling within the same category.
+
+Consensus will be determined at two points only. After Round 1, items with consensus that they are unimportant will be excluded; every other item will go to Round 2. Round 2 is for characterization only: a summary score for each item will be created by calculating the median of its four property ratings, and these results will inform discussion at the consensus meeting. Final consensus on which items become core, optional or excluded items will be reached at the consensus meeting.
 
 <!-- Figure: e-Delphi consensus process. Flowchart drawn in site colours (generated, same structure as the original draw.io figure); stage cards are shown instead on phones -->
 
@@ -125,80 +127,45 @@ A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be us
 <!-- Flowchart for wider screens; the stage cards below replace it on phones -->
 <svg class="flow-svg" viewBox="0 0 760 500" role="img" aria-labelledby="flow-svg-title flow-svg-desc" font-family="Assistant, Helvetica, Arial, sans-serif" xmlns="http://www.w3.org/2000/svg">
 <title id="flow-svg-title">e-Delphi consensus process</title>
-<desc id="flow-svg-desc">Round 1: initial candidate items are rated in an anonymized e-Delphi survey. With consensus, items are excluded (irrelevant), sent for further discussion at the consensus meeting (equivocal) or kept as core items (relevant); items without consensus go to Round 2. Round 2: new and non-consensus items are rated the same way; equivocal and non-consensus items go to the consensus meeting. Consensus meeting, hybrid or online with discussion and a Delphi survey: with consensus, items are excluded, optional (equivocal relevance) or core; items without consensus are excluded.</desc>
+<desc id="flow-svg-desc">Round 1: initial candidate items are rated on importance in an anonymized e-Delphi survey. Items with consensus that they are unimportant are excluded; all other items go to Round 2. Round 2: remaining and new items are characterized on four rating properties, with no consensus step, and all items and their ratings go to the consensus meeting. Consensus meeting, hybrid or online with discussion and a Delphi survey: with consensus, items are excluded, optional (equivocal importance) or core; items without consensus are excluded.</desc>
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6c757d"/></marker></defs>
 <text x="180" y="18" font-size="15" fill="#212529" font-weight="700" text-anchor="middle">Round 1 e-Delphi</text>
 <rect x="20.0" y="30" width="320" height="30" rx="6" fill="#e6f2f8"/>
 <text x="180" y="49.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Review of initial candidate items</text>
 <path d="M180 60 V78" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
 <rect x="20.0" y="80" width="320" height="34" rx="6" fill="#c6e2ef"/>
-<text x="180" y="101.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Anonymized e-Delphi survey of candidate items</text>
+<text x="180" y="101.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Anonymized e-Delphi survey: importance rating</text>
 <path d="M180 114 V126" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M120 126 H300" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M120 126 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M300 126 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="70.0" y="140" width="100" height="30" rx="6" fill="#ffffff" stroke="#8fbdd3" stroke-width="1.5"/>
-<text x="120" y="159.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Consensus<tspan font-size="9" dy="-5">1</tspan></text>
-<rect x="250.0" y="140" width="100" height="30" rx="6" fill="#ffffff" stroke="#8fbdd3" stroke-width="1.5"/>
-<text x="300" y="159.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">No consensus</text>
-<path d="M120 170 V182" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M38 182 H202" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M38 182 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M120 182 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M202 182 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="0.0" y="198" width="76" height="38" rx="6" fill="#e3e7ea"/>
-<text x="38" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Excluded</text>
-<text x="38" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">item</text>
-<rect x="82.0" y="198" width="76" height="38" rx="6" fill="#fddcb9"/>
-<text x="120" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Further</text>
-<text x="120" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">discussion</text>
-<rect x="164.0" y="198" width="76" height="38" rx="6" fill="#cfe8d3"/>
-<text x="202" y="221.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Core item</text>
-<text x="38" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Irrelevant</text>
-<text x="120" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Equivocal</text>
-<text x="202" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Relevant</text>
-<path d="M300 170 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="262.0" y="198" width="76" height="38" rx="6" fill="#fddcb9"/>
-<text x="300" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Further</text>
-<text x="300" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">discussion</text>
+<path d="M100 126 H260" fill="none" stroke="#6c757d" stroke-width="1.5"/>
+<path d="M100 126 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
+<path d="M260 126 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="30.0" y="140" width="140" height="38" rx="6" fill="#ffffff" stroke="#8fbdd3" stroke-width="1.5"/>
+<text x="100" y="156.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Consensus<tspan font-size="9" dy="-5">1</tspan><tspan dy="5"> on</tspan></text>
+<text x="100" y="171.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">unimportant items</text>
+<rect x="190.0" y="140" width="140" height="38" rx="6" fill="#ffffff" stroke="#8fbdd3" stroke-width="1.5"/>
+<text x="260" y="163.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">All other items</text>
+<path d="M100 178 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="62.0" y="198" width="76" height="38" rx="6" fill="#e3e7ea"/>
+<text x="100" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Excluded</text>
+<text x="100" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">item</text>
+<text x="100" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Unimportant</text>
+<path d="M260 178 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="215.0" y="198" width="90" height="38" rx="6" fill="#fddcb9"/>
+<text x="260" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Rated in</text>
+<text x="260" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Round 2</text>
 <text x="580" y="18" font-size="15" fill="#212529" font-weight="700" text-anchor="middle">Round 2 e-Delphi</text>
 <rect x="420.0" y="30" width="320" height="30" rx="6" fill="#e6f2f8"/>
-<text x="580" y="49.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Review of new and non-consensus items</text>
+<text x="580" y="49.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Review of remaining and new items</text>
 <path d="M580 60 V78" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
 <rect x="420.0" y="80" width="320" height="34" rx="6" fill="#c6e2ef"/>
-<text x="580" y="101.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Anonymized e-Delphi survey of candidate items</text>
-<path d="M580 114 V126" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M520 126 H700" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M520 126 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M700 126 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="470.0" y="140" width="100" height="30" rx="6" fill="#ffffff" stroke="#8fbdd3" stroke-width="1.5"/>
-<text x="520" y="159.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Consensus<tspan font-size="9" dy="-5">1</tspan></text>
-<rect x="650.0" y="140" width="100" height="30" rx="6" fill="#ffffff" stroke="#8fbdd3" stroke-width="1.5"/>
-<text x="700" y="159.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">No consensus</text>
-<path d="M520 170 V182" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M438 182 H602" fill="none" stroke="#6c757d" stroke-width="1.5"/>
-<path d="M438 182 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M520 182 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M602 182 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="400.0" y="198" width="76" height="38" rx="6" fill="#e3e7ea"/>
-<text x="438" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Excluded</text>
-<text x="438" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">item</text>
-<rect x="482.0" y="198" width="76" height="38" rx="6" fill="#fddcb9"/>
-<text x="520" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Further</text>
-<text x="520" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">discussion</text>
-<rect x="564.0" y="198" width="76" height="38" rx="6" fill="#cfe8d3"/>
-<text x="602" y="221.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Core item</text>
-<text x="438" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Irrelevant</text>
-<text x="520" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Equivocal</text>
-<text x="602" y="252" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Relevant</text>
-<path d="M700 170 V196" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
-<rect x="662.0" y="198" width="76" height="38" rx="6" fill="#fddcb9"/>
-<text x="700" y="214.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Further</text>
-<text x="700" y="229.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">discussion</text>
-<path d="M300 236 V266 H380 V45 H428" fill="none" stroke="#6c757d" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
-<path d="M120 260 V316" fill="none" stroke="#6c757d" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
-<path d="M520 260 V316" fill="none" stroke="#6c757d" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
-<path d="M700 236 V316" fill="none" stroke="#6c757d" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<text x="580" y="101.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Anonymized e-Delphi survey: four rating properties</text>
+<path d="M580 114 V138" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
+<rect x="460.0" y="140" width="240" height="38" rx="6" fill="#fddcb9"/>
+<text x="580" y="156.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">All items characterized on the</text>
+<text x="580" y="171.0" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">four properties (no consensus step)</text>
+<text x="580" y="200" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Ratings go to the consensus meeting</text>
+<path d="M260 236 V266 H380 V45 H428" fill="none" stroke="#6c757d" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+<path d="M580 208 V316" fill="none" stroke="#6c757d" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
 <text x="380.0" y="296" font-size="15" fill="#212529" font-weight="700" text-anchor="middle">Consensus meeting</text>
 <rect x="20.0" y="318" width="720" height="34" rx="6" fill="#c6e2ef"/>
 <text x="380.0" y="339.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Hybrid or online with discussion and Delphi survey</text>
@@ -221,9 +188,9 @@ A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be us
 <text x="250" y="459.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Optional item</text>
 <rect x="330.0" y="438" width="120" height="34" rx="6" fill="#cfe8d3"/>
 <text x="390" y="459.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Core item</text>
-<text x="110" y="490" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Irrelevant</text>
-<text x="250" y="490" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Equivocal relevance</text>
-<text x="390" y="490" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Relevant</text>
+<text x="110" y="490" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Unimportant</text>
+<text x="250" y="490" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Equivocal importance</text>
+<text x="390" y="490" font-size="11.5" fill="#5f6b72" font-weight="400" text-anchor="middle">Important</text>
 <path d="M640 410 V436" fill="none" stroke="#6c757d" stroke-width="1.5" marker-end="url(#arr)"/>
 <rect x="580.0" y="438" width="120" height="34" rx="6" fill="#e3e7ea"/>
 <text x="640" y="459.5" font-size="13" fill="#212529" font-weight="400" text-anchor="middle">Excluded item</text>
@@ -235,16 +202,14 @@ A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be us
       <p class="flow-label">Reviews</p>
       <p class="flow-text">Initial candidate items</p>
       <p class="flow-label">Method</p>
-      <p class="flow-text">Anonymized e-Delphi survey of candidate items</p>
-      <p class="flow-label">Consensus<sup>1</sup> reached</p>
+      <p class="flow-text">Anonymized e-Delphi survey: importance rating</p>
+      <p class="flow-label">Consensus<sup>1</sup> on unimportant items</p>
       <ul class="flow-outcomes">
-<li><span class="flow-chip chip-core">Core item</span> <span class="flow-note">relevant</span></li>
-<li><span class="flow-chip chip-discuss">Further discussion</span> <span class="flow-note">equivocal → consensus meeting</span></li>
-<li><span class="flow-chip chip-excluded">Excluded item</span> <span class="flow-note">irrelevant</span></li>
+<li><span class="flow-chip chip-excluded">Excluded item</span></li>
       </ul>
-      <p class="flow-label">No consensus</p>
+      <p class="flow-label">All other items</p>
       <ul class="flow-outcomes">
-<li><span class="flow-chip chip-discuss">Further discussion</span> <span class="flow-note">→ Round 2</span></li>
+<li><span class="flow-chip chip-discuss">Rated in Round 2</span></li>
       </ul>
     </div>
   </div>
@@ -253,19 +218,11 @@ A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be us
     <div class="flow-head"><span class="flow-num">2</span>Round 2 e-Delphi</div>
     <div class="flow-body">
       <p class="flow-label">Reviews</p>
-      <p class="flow-text">New and non-consensus items</p>
+      <p class="flow-text">Remaining and new items</p>
       <p class="flow-label">Method</p>
-      <p class="flow-text">Anonymized e-Delphi survey of candidate items</p>
-      <p class="flow-label">Consensus<sup>1</sup> reached</p>
-      <ul class="flow-outcomes">
-<li><span class="flow-chip chip-core">Core item</span> <span class="flow-note">relevant</span></li>
-<li><span class="flow-chip chip-discuss">Further discussion</span> <span class="flow-note">equivocal → consensus meeting</span></li>
-<li><span class="flow-chip chip-excluded">Excluded item</span> <span class="flow-note">irrelevant</span></li>
-      </ul>
-      <p class="flow-label">No consensus</p>
-      <ul class="flow-outcomes">
-<li><span class="flow-chip chip-discuss">Further discussion</span> <span class="flow-note">→ consensus meeting</span></li>
-      </ul>
+      <p class="flow-text">Anonymized e-Delphi survey: four rating properties</p>
+      <p class="flow-label">Outcome</p>
+      <p class="flow-text">Characterization only, with no consensus step. All items and their ratings go to the consensus meeting.</p>
     </div>
   </div>
   <div class="flow-arrow" aria-hidden="true">&#8594;</div>
@@ -273,14 +230,14 @@ A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be us
     <div class="flow-head"><span class="flow-num">3</span>Consensus meeting</div>
     <div class="flow-body">
       <p class="flow-label">Reviews</p>
-      <p class="flow-text">Items for further discussion from Rounds 1 and 2</p>
+      <p class="flow-text">All items from Round 2, with their ratings</p>
       <p class="flow-label">Method</p>
       <p class="flow-text">Hybrid or online with discussion and Delphi survey</p>
       <p class="flow-label">Consensus<sup>1</sup> reached</p>
       <ul class="flow-outcomes">
-<li><span class="flow-chip chip-core">Core item</span> <span class="flow-note">relevant</span></li>
-<li><span class="flow-chip chip-optional">Optional item</span> <span class="flow-note">equivocal relevance</span></li>
-<li><span class="flow-chip chip-excluded">Excluded item</span> <span class="flow-note">irrelevant</span></li>
+<li><span class="flow-chip chip-core">Core item</span> <span class="flow-note">important</span></li>
+<li><span class="flow-chip chip-optional">Optional item</span> <span class="flow-note">equivocal importance</span></li>
+<li><span class="flow-chip chip-excluded">Excluded item</span> <span class="flow-note">unimportant</span></li>
       </ul>
       <p class="flow-label">No consensus</p>
       <ul class="flow-outcomes">
@@ -290,8 +247,8 @@ A 7-point Likert scale (1 = highly irrelevant to 7 = highly relevant) will be us
   </div>
 </div>
 <div class="flow-legend">
-  <p><sup>1</sup> Consensus: at least 70% of panellist votes fall within the same category (irrelevant, equivocal, relevant); no consensus if agreement is below 70%.</p>
-  <p>Item relevance: <span class="flow-chip chip-core">Core item</span> highly or moderately relevant · <span class="flow-chip chip-discuss">Further discussion</span> slightly relevant, neutral or slightly irrelevant · <span class="flow-chip chip-excluded">Excluded item</span> moderately or highly irrelevant</p>
+  <p><sup>1</sup> Consensus: at least 70% of panellist votes fall within the same category (unimportant, equivocal, important); no consensus if agreement is below 70%.</p>
+  <p>Item importance: <span class="flow-chip chip-core">Core item</span> highly or moderately important · <span class="flow-chip chip-optional">Optional item</span> slightly important, neutral or slightly unimportant · <span class="flow-chip chip-excluded">Excluded item</span> moderately or highly unimportant</p>
 </div>
 <figcaption id="flow-caption" class="caption">e-Delphi consensus process for the Public Health Environmental Surveillance Evaluation Framework (PHES-EF)</figcaption>
 </figure>

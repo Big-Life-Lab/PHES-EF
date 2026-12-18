@@ -12,7 +12,7 @@ PHES-EF is being developed using an established, internationally recognized cons
 - International consensus via a two-round e-Delphi survey and a consensus meeting
 - Diverse perspectives from content experts, knowledge users and engaged members of the public
 - Transparent development with open sharing of materials and progress on the [Open Science Framework](https://osf.io/8tcz6/)
-- Broad applicability across public health environmental surveillance systems, using wastewater-based surveillance as an example
+- Broad applicability across public health environmental surveillance systems, using wastewater and environmental surveillance (WES) as an example
 :::
 
 The framework will be developed in five steps.
@@ -53,8 +53,8 @@ The framework will be developed in five steps.
 ### Conduct the international e-Delphi survey {.step-title .unnumbered .unlisted}
 :::
 
-- Recruit, screen and register international panellists (registration will open in January 2027)
-- Run two online survey rounds in spring 2027
+- Recruit, screen and register international panellists (registration will open in February 2027)
+- Run two online survey rounds from March to June 2027
 
 [Upcoming]{.step-badge .badge-upcoming}
 ::::
@@ -66,7 +66,7 @@ The framework will be developed in five steps.
 ### Hold the consensus meeting {.step-title .unnumbered .unlisted}
 :::
 
-- Hold a hybrid or virtual consensus meeting in September or October 2027
+- Hold a hybrid or virtual consensus meeting in September 2027
 - Reach expert consensus on the final list of items and agree on dissemination strategies
 
 [Upcoming]{.step-badge .badge-upcoming}
@@ -110,9 +110,9 @@ Key dates are in the [timeline](#timeline) below. For details on recruitment, el
 
 In preparation for the consensus meeting, the study working group will categorize the remaining candidate items for consideration into a preliminary evaluation framework. This will include merging and/or modifying the remaining items based on gathered feedback from the e-Delphi rounds.
 
-A hybrid or virtual consensus meeting will be held in September or October 2027, using the Surveylet Delphi survey platform, after the results of the e-Delphi have been compiled and analysed. The primary objective of the meeting will be to achieve expert consensus on the final list of items for PHES-EF, through review and discussion of salient items. This process will be guided by the empirical evidence that was identified during the scoping reviews, and the opinions gathered during the e-Delphi process. The secondary objective will be to discuss publication and dissemination strategies for the final evaluation framework.
+A hybrid or virtual consensus meeting will be held in September 2027, using the Surveylet Delphi survey platform, after the results of the e-Delphi have been compiled and analysed. The primary objective of the meeting will be to achieve expert consensus on the final list of items for PHES-EF, through review and discussion of salient items. This process will be guided by the empirical evidence that was identified during the scoping reviews, and the opinions gathered during the e-Delphi process. The secondary objective will be to discuss publication and dissemination strategies for the final evaluation framework.
 
-Steps to produce the final list of items are as follows: (i) present the results of the e-Delphi exercise (name, rationale, and score of each item); (ii) discuss the rationale and relevance for including the items in the framework; and (iii) vote on equivocal and non-consensual items. PHES-EF will be developed based on the final list of items that receive consensus during the executive group consensus meeting.
+Steps to produce the final list of items are as follows: (i) present the results of the e-Delphi exercise (name, rationale, and score of each item); (ii) discuss the rationale and relevance for including the items in the framework; and (iii) vote on each item to reach final consensus. PHES-EF will be developed based on the final list of items that receive consensus during the executive group consensus meeting.
 
 ### Step 5: Dissemination of evaluation framework
 
@@ -124,7 +124,7 @@ The development of the evaluation framework will be reported in a statement docu
 
 :::::: timeline
 ::::: {.timeline-item .phase-prep .current}
-[Fall 2026]{.timeline-date}
+[Fall 2026 to February 2027]{.timeline-date}
 
 :::: timeline-content
 [Preparing the survey]{.timeline-title} [Now]{.timeline-now}
@@ -134,7 +134,7 @@ Finalizing the list of candidate items, then building and piloting the e-Delphi 
 :::::
 
 ::::: {.timeline-item .phase-delphi}
-[January 2027]{.timeline-date}
+[February 2027]{.timeline-date}
 
 :::: timeline-content
 [Panellist registration]{.timeline-title}
@@ -144,22 +144,22 @@ Panellists will complete a short screening questionnaire. Recruitment will conti
 :::::
 
 ::::: {.timeline-item .phase-delphi}
-[March 2027]{.timeline-date}
+[March to April 2027]{.timeline-date}
 
 :::: timeline-content
 [Round 1]{.timeline-title}
 
-Panellists will rate each candidate item for inclusion and suggest new items. Round 1 will be open for about five weeks and take about an hour.
+Panellists will rate how important each candidate item is for inclusion and suggest new items. Round 1 will be open for about five weeks and take about an hour.
 ::::
 :::::
 
 ::::: {.timeline-item .phase-delphi}
-[April to May 2027]{.timeline-date}
+[May to June 2027]{.timeline-date}
 
 :::: timeline-content
 [Round 2]{.timeline-title}
 
-Panellists will rate new items and re-rate items without consensus across four rating properties, with group results from Round 1.
+Panellists will rate all items not excluded in Round 1, plus new items, on four rating properties, with group results from Round 1.
 ::::
 :::::
 
@@ -174,7 +174,7 @@ Results will be analysed and a preliminary framework will be prepared.
 :::::
 
 ::::: {.timeline-item .phase-consensus}
-[Fall 2027]{.timeline-date}
+[September 2027]{.timeline-date}
 
 :::: timeline-content
 [Consensus meeting]{.timeline-title}
